@@ -217,4 +217,4 @@ Each test file was opened in Multisim, simulated, and the meter reading was comp
 ## License
 
 [MIT](LICENSE) © 2026 MCarraroDev.
-`msdecomp.py` contains a port of Mark Adler's `blast.c` (zlib license, original notice kept in the file).
+`msdecomp.py` contains a port of Mark Adler's `blast.c` (zlib license, see [NOTICE](NOTICE); original notice kept in the file).

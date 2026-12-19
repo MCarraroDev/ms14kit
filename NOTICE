@@ -1,0 +1,2 @@
+msdecomp.py contains a Python port of blast.c by Mark Adler, distributed
+under the zlib license. Its original notice is kept in msdecomp.py.
