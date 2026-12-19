@@ -1,0 +1,8 @@
+{
+  "title": "RC low-pass filter, fc = 1.59 kHz",
+  "parts": [
+    {"ref": "V1", "nodes": ["in", "0"], "value": "AC 1 SIN(0 1 1k)"},
+    {"ref": "R1", "nodes": ["in", "out"], "value": "1k"},
+    {"ref": "C1", "nodes": ["out", "0"], "value": "100n"}
+  ]
+}

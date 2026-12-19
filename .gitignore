@@ -1,0 +1,11 @@
+# Data extracted from a Multisim install is NI's copyrighted content: never commit it.
+raw/
+xml/
+svg/
+svgz/
+svg_instruments/
+*.ms14
+*.bin
+*.cir
+models/*.lib
+__pycache__/

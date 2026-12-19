@@ -1,0 +1,17 @@
+{
+  "title": "Inverting summer with buffered inputs",
+  "parts": [
+    {"ref": "V1", "nodes": ["vp", "0"], "value": "DC 12"},
+    {"ref": "V2", "nodes": ["0", "vn"], "value": "DC 12"},
+    {"ref": "R1A", "nodes": ["vp", "w1"], "value": "5.8k"},
+    {"ref": "R1B", "nodes": ["w1", "0"], "value": "4.2k"},
+    {"ref": "R2A", "nodes": ["vp", "w2"], "value": "8.3k"},
+    {"ref": "R2B", "nodes": ["w2", "0"], "value": "1.7k"},
+    {"ref": "U2", "nodes": ["b1", "b1", "w1", "vn", "vp"], "model": "741__OPAMP__1"},
+    {"ref": "U3", "nodes": ["b2", "b2", "w2", "vn", "vp"], "model": "741__OPAMP__1"},
+    {"ref": "R3", "nodes": ["b1", "sum"], "value": "10k"},
+    {"ref": "R4", "nodes": ["b2", "sum"], "value": "10k"},
+    {"ref": "R5", "nodes": ["sum", "out"], "value": "10k"},
+    {"ref": "U1", "nodes": ["out", "sum", "0", "vn", "vp"], "model": "741__OPAMP__1"}
+  ]
+}
